@@ -1,0 +1,10 @@
+Without lock: 1100
+With lock: 2000 | Expected: 2000
+I/O Sequential 0.801437s
+I/O ThreadPoolExecutor 0.204220s
+I/O ProcessPoolExecutor 0.310240s
+CPU Sequential 0.693136s
+CPU ThreadPoolExecutor 0.744732s
+CPU ProcessPoolExecutor 0.491579s
+I/O threads overlap waiting. In standard CPython, the GIL limits parallel Python CPU work in threads. Processes have separate interpreters; startup overhead can outweigh gains.
+SQL Server rollback and queue execution: not run.
