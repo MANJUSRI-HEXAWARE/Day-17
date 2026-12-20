@@ -1,0 +1,4 @@
+Run pending: SQL Server and MongoDB are required for live execution.
+Run python learner.py to capture the actual results here.
+Expected sections: feedback CRUD, combined learner details, activity indexes,
+sequential and concurrent timings for 50 learners, retry demonstration.
