@@ -1,0 +1,22 @@
+ORDER SERVICE - CONSOLE EVIDENCE
+Status: Pending live SQL Server execution.
+
+Run order.sql in SSMS, then run python order.py.
+The program replaces this file with the actual console transcript.
+
+Expected checks on a fresh demo database (not observed results):
+
+Task 2 - Rollback
+An order exceeding available stock is rejected.
+Stock and order count before: (100, 0)
+Stock and order count after:  (100, 0)
+Both values must remain unchanged.
+
+Task 3 - SQL injection demonstration
+The read-only string-formatted query returns an unintended row.
+The parameterized query treats the same input as literal text.
+Expected unsafe rows: 1
+Expected parameterized rows: 0
+
+The actual transcript also includes CRUD, view fetch methods,
+memory discussion and the 20-order concurrency demonstration.
